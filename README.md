@@ -6,7 +6,7 @@ simulated in Xilinx Vivado.
 
 ## Features
 - Separate write and read clocks (wclk, rclk)
-- Dual-port RAM storage, 4 words x 32 bits
+- Dual-port RAM storage
 - Gray-coded read and write pointers (6 bits)
 - Two-stage flip-flop synchronizers for pointer crossing
 - Full and empty flag generation
