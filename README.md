@@ -29,9 +29,9 @@ Write Pointer checks Full flag and Read Pointer checks Empty Flag, then both wor
 ## Files
 | File | Description |
 |---|---|
-| async_fifo.v | FIFO design |
-| Testbench.v | Testbench with different write/read clocks |
-| Output.png | Simulation waveform |
+| AsyncFIFO.v | FIFO design |
+| AsyncTB.v | Testbench with different write/read clocks |
+| output.png | Simulation waveform |
 
 ## Tools
 Verilog HDL, Xilinx Vivado 2025.2
