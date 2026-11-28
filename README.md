@@ -22,6 +22,10 @@ simulated in Xilinx Vivado.
 - full: write pointer equals the synchronised read pointer with the
   top two bits inverted.
 
+##Waveform
+![Write operation then read operation](output.png)
+Write Pointer checks Full flag and Read Pointer checks Empty Flag, then both works simultaneously.
+
 ## Files
 | File | Description |
 |---|---|
